@@ -12,7 +12,8 @@ The implementation focuses on building a realistic streaming architecture, separ
 Additionally, two analytical views were created in Snowflake, and a basic dashboard was developed within Snowflake to visualize the processed data.
 
 <!-- DASHBOARD SCREENSHOT -->
-<!-- Add your dashboard screenshot here -->
+<img width="1781" height="847" alt="Screenshot 2026-03-27 121441" src="https://github.com/user-attachments/assets/ecd0a68d-ffde-43cd-b310-7992217af669" />
+
 
 ---
 
